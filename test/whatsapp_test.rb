@@ -9,6 +9,10 @@ class WhatsappTest < Minitest::Test
     assert_includes Fopost::PLATFORMS, 'whatsapp'
   end
 
+  def test_linkedin_page_is_on_the_platform_list
+    assert_includes Fopost::PLATFORMS, 'linkedin-page'
+  end
+
   def test_a_template_create_returns_the_review_status_the_platform_gave_it
     transport.stub(:post, '/accounts/a1/whatsapp/templates', json: {
                      'data' => {

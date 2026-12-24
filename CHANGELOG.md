@@ -8,6 +8,7 @@ All notable changes to this gem are documented here. The format follows
 
 ### Added
 
+- `linkedin-page` in `Fopost::PLATFORMS`.
 - `client.designs` (scope `posts`): `list`, `create`, `get`, `update`, `delete`, `versions`,
   `restore_version`, `duplicate`, `export`, `bulk`, `posts`, `from_post` and `text_to_slides`
   (also `ai`). The design document is a plain Hash. New models `Design`, `DesignVersion`,

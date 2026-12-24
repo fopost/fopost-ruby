@@ -6,6 +6,7 @@ module Fopost
   PLATFORMS = %w[
     twitter
     linkedin
+    linkedin-page
     facebook
     instagram
     instagram-business
